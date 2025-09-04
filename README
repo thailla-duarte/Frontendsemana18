@@ -1,0 +1,113 @@
+React + Cypress Project
+
+Um projeto React simples com Cypress configurado para testes end-to-end.
+
+🚀 Tecnologias
+
+•
+React 19 - Biblioteca JavaScript para construção de interfaces
+
+•
+Vite - Build tool e dev server
+
+•
+Cypress 15 - Framework de testes end-to-end
+
+•
+Tailwind CSS - Framework CSS utilitário
+
+•
+shadcn/ui - Componentes de UI
+
+📦 Instalação
+
+Bash
+
+
+# Clone o repositório
+git clone <url-do-repositorio>
+
+# Entre no diretório
+cd react-cypress-project
+
+# Instale as dependências
+pnpm install
+
+
+🛠️ Scripts Disponíveis
+
+Bash
+
+
+# Iniciar servidor de desenvolvimento
+pnpm run dev
+
+# Build para produção
+pnpm run build
+
+# Executar testes do Cypress (headless)
+pnpm run test:e2e
+
+# Abrir interface do Cypress
+pnpm run cypress:open
+
+# Executar testes do Cypress
+pnpm run cypress:run
+
+
+🧪 Testes
+
+O projeto inclui testes end-to-end com Cypress que verificam:
+
+•
+✅ Exibição do título da aplicação
+
+•
+✅ Funcionamento do botão contador
+
+•
+✅ Incremento do contador ao clicar
+
+•
+✅ Exibição da descrição do projeto
+
+•
+✅ Presença do logo do React
+
+📁 Estrutura do Projeto
+
+Plain Text
+
+
+react-cypress-project/
+├── cypress/
+│   ├── e2e/
+│   │   └── app.cy.js
+│   ├── support/
+│   │   ├── commands.js
+│   │   └── e2e.js
+│   └── fixtures/
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.jsx
+│   └── main.jsx
+├── cypress.config.js
+└── package.json
+
+
+🌐 Desenvolvimento
+
+1.
+Inicie o servidor de desenvolvimento:
+
+2.
+A aplicação estará disponível em http://localhost:5173
+
+3.
+Para executar os testes:
+
+📝 Licença
+
+Este projeto está sob a licença MIT.
+
